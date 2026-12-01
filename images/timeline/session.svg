@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="#b08a4a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- كاميرا تصوير -->
+  <path d="M6 18a4 4 0 0 1 4-4h5l3-4h12l3 4h5a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4z" />
+  <circle cx="24" cy="26" r="7.5" />
+  <circle cx="24" cy="26" r="3.5" opacity=".5" />
+  <circle cx="36" cy="19.5" r="1.2" fill="#b08a4a" />
+  <path d="M40 6v4M38 8h4" opacity=".7" />
+</svg>
